@@ -1,0 +1,406 @@
+main-head{ 
+    padding: 0px 80px;
+    justify-content: space-between;
+    height: 100px;
+
+}
+.flax{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    
+}
+.blank{
+    font-style: normal;
+    color: black;
+    -webkit-text-fill-color:white;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color:black;
+    -webkit-text-stroke-width: -5px;
+    font-weight: 800;
+    font-size: xxx-large;
+    
+    
+   
+}
+.iop{
+    padding-right: 30px;
+}
+.p1{
+    font-weight: 400;
+}
+.p2{
+    font-weight: 800;
+}
+.p3{
+    font-weight: 800;
+}
+.p4{
+    font-weight: 800;
+}
+.qwerty{
+    color: white;
+    background-color: black;
+    width: 100px;
+    height: 50px;
+    border-radius: 6px;
+    display: flex;
+    padding-top: 15px;
+    padding-left: 25px;
+    padding-right: 100px;
+    
+    
+}
+.no-decoration{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+
+}
+.page1{
+    padding: 0px 80px;
+    height: 70vh;
+}
+.inner-div{
+    display: flex;
+    height: 80vh;
+    flex-direction: column;
+
+}
+.intro{
+    font-size: 65px;
+       
+}
+.intro1{
+    margin-bottom: -30px;
+}
+    
+.second-intro{
+    font-weight: normal;
+    font-size: 15px;
+    color: black;
+
+}
+.social{
+    display: flex;
+    gap: 25px;
+    bottom: 50px;
+    padding: 100px;
+    padding-left: 5px;
+    margin-top: -35px;
+}
+.para{
+    font-size: 20px;
+    
+
+
+}
+.lap{
+    
+    left: 650px;
+   
+}
+.logo{
+    display:grid;
+    grid-template-columns: auto auto auto auto auto;
+    padding: 100px;
+    padding-bottom: 100px;
+    gap: 55px;
+    padding-top: 100px;
+  
+
+}
+.page2{
+    justify-content: center;
+    display: flex;
+    font-size:40px ;
+  
+
+}
+.content{
+    background-color: black;
+    color: white;
+    height: 1200px;
+
+}
+.con{
+    background-color:black;
+    justify-content: center;
+    display: flex;
+    width: 1500px;
+    font-size: 40px;
+    
+}
+.google{
+    background-color: black;
+    align-items: center;
+    width:1300px;
+    height: 200px;
+    border-radius: 10px;
+    border: white solid 3px;
+    margin-left: 100px;
+
+}
+.google1{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    
+}
+.google2{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+           
+}
+.youtube{
+    align-items: center;
+    width: 1300px;
+    height: 250px;
+    margin-top: 100px;
+    background-color: rgb(106, 104, 104);
+    border-radius: 10px;
+    margin-left: 100px;
+
+}
+.youtube1{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+
+}
+.youtube2{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+.youtube4{
+    padding-left: 30px;
+
+}
+.apple{
+    background-color: black;
+    align-items: center;
+    width:1300px;
+    height: 200px;
+    border-radius: 10px;
+    border: white solid 3px;
+    margin-left: 100px;
+    margin-top: 100px;
+
+}
+.apple1{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    
+}
+.apple2{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+           
+}
+.apple4{
+   padding-left: 30px;
+    
+}
+.com1{
+    margin-top: 100px;
+    padding-left: 60px;
+    
+    
+}
+.com2{
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-bottom: 100px;
+    
+}
+.com{
+    display: flex;
+    padding: 0px 32px;
+
+}
+.project{
+    background-color:black;
+    color: white;
+    padding: 0px 30px;
+    
+}
+.project1{
+    display: flex;
+    justify-content: center;
+    font-size: xx-large;
+
+}
+.project2{
+    display: flex;
+    gap: 100px;
+    
+
+}
+.project3{
+    padding-left: 100px;
+
+}
+.project5{
+    display: flex;
+    gap: 100px;
+   
+
+}
+.project6{
+    padding: 100px;
+
+}
+.project7{
+    padding-top: 100px;
+
+}
+.project8{
+    display: flex;
+    gap: 100px;
+
+}
+.project9{
+    padding-left: 100px;
+
+}
+.project10{
+    padding-bottom: 100px;
+
+}
+.test{
+    
+    
+    margin-top: 50px;
+}
+.test1{
+    font-size: xx-large;
+    justify-content: center;
+    display: flex;
+    
+}
+.test2{
+    background-color:white;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.test3{
+    background-color: white;
+    width: 370px;
+    height: 398px;
+    border-radius: 10px;
+    justify-items:center ;
+    display: grid;
+    box-shadow: 1px 4px 6px black;
+    align-content: center;
+    
+    
+}
+.test6{
+    width: 370px;
+    height: 398px;
+    background-color:black;
+    border-radius: 10px;
+    display: grid;
+    color: white;
+    justify-items: center;
+    align-content: center;
+}
+.test7{
+    width: 370px;
+    height: 398px;
+    background-color:white;
+    border-radius: 10px;
+    justify-items: center;
+    display: grid;
+    box-shadow: 1px 4px 6px black;
+    align-content: center;
+    
+}
+.for2{
+    display: grid;
+    padding-left: 100px;
+    gap: 30px;
+    
+}
+.for{
+    background-color:white;
+    display: flex;
+    padding: 100px;
+    gap: 100px;
+    
+}
+.for1{
+    background-color:white;
+    width: 650px;
+    margin-left: -100px;
+    
+    
+}
+.for7{
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 60px;
+    border-radius: 6px;
+    
+}
+.for8{
+    display: flex;
+    gap: 30px;
+    padding-left: 100px;
+    margin-top: 30px;
+
+}
+.for3{
+    width: 500px;
+    height: 30px;
+    border-radius: 6px;
+    
+}
+.for6{
+    width: 502px;
+    height: 150px;
+    border-radius: 6px;
+}
+.for10{
+    font-size: xxx-large;
+}
+.for11{
+    color: black;
+    -webkit-text-stroke-color:black;
+    -webkit-text-fill-color: white;
+    -webkit-text-stroke-width: 2px;
+}
+.footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 80px;
+    height: 80px;
+    
+
+    
+    
+}
+.footer1{
+    display: flex;
+    padding-top: 5px;
+    
+    
+}
+.footer3{
+    padding-top: 10px;
+}
